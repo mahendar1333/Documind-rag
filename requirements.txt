@@ -1,0 +1,19 @@
+# Core
+streamlit>=1.32.0
+langchain>=0.1.16
+langchain-community>=0.0.36
+
+# LLM & Embeddings (all free/local)
+ollama>=0.1.8
+sentence-transformers>=2.6.1
+
+# Vector store
+chromadb>=0.4.24
+
+# PDF processing
+pypdf>=4.1.0
+pymupdf>=1.24.0          # fallback PDF loader
+
+# Utilities
+python-dotenv>=1.0.1
+requests>=2.31.0
